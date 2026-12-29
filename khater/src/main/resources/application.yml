@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: khater-tires
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/khater_tires
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # Automatically creates tables based on your Java classes
+    show-sql: false       # Prints SQL to the console so you can see what's happening
+    properties:
+      hibernate:
+        format_sql: true
+
+
+server:
+   port: 7777
+
+springdoc:
+  swagger-ui:
+    path: Khater/swagger-ui.html

@@ -1,0 +1,14 @@
+# Runtime logs
+logs/
+*.log
+*.log.gz
+
+# Local tool settings
+.claude/
+.idea/
+desktop.ini
+
+# Local environment files
+.env
+.env.*
+!.env.example
